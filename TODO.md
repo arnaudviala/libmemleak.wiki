@@ -1,5 +1,4 @@
-# TODO
-
+```
 [ ] have an autostart
     The idea is to have a very basic mode. When we run the program with
     libmemleak monitoring everything from the start. Then, stop the program and show the leaks.
@@ -23,4 +22,4 @@
         + Widget2
         + Widget3
         + ...
-        
+ ```
